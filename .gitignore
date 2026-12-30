@@ -50,3 +50,6 @@ next-env.d.ts
 # Private sales notes, never published
 /docs/
 /pitch/
+
+# Photos belong to Lolo Hauling: demo only, keep out of a public repo
+/public/lolo/

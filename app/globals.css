@@ -1,21 +1,21 @@
 :root {
-  --ink: #17211b;
+  --ink: #121412;
   --muted: #56625b;
   --paper: #f3f4ef;
   --card: #fff;
   --line: #cfd4cb;
-  --go: #1c6b3f;
-  --go-dark: #14512f;
+  --go: #08780f;
+  --go-dark: #065c0b;
   --warn: #8a4b00;
   --warn-bg: #fdf0d9;
   --stop: #a01c1c;
   --stop-bg: #fbe6e4;
 }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1.0625rem/1.5 var(--font-body), sans-serif; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1rem/1.55 var(--font-body), sans-serif; }
 h1, h2, h3, p, ul, ol, fieldset { margin: 0; padding: 0; }
-h1, h2, .brand, .worth, .position { font-family: var(--font-heading), sans-serif; font-weight: 700; line-height: 1.05; }
-h1 { font-size: clamp(2.4rem, 9vw, 3.5rem); text-wrap: balance; }
+h1, h2, .brand, .worth, .position { font-family: var(--font-heading), sans-serif; font-weight: 800; line-height: 1.12; letter-spacing: -.02em; }
+h1 { font-size: clamp(2rem, 7vw, 2.9rem); text-wrap: balance; }
 h2 { font-size: 1.6rem; margin-bottom: .75rem; }
 a { color: var(--go); }
 :focus-visible { outline: 3px solid var(--go); outline-offset: 2px; }
