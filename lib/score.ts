@@ -2,7 +2,7 @@ import type { Prices } from "../config/company";
 import type { Analysis, Condition } from "./types";
 
 /**
- * TODO(Arun): your call. How much of an item's good-condition resale price
+ * TODO(Ayush): your call. How much of an item's good-condition resale price
  * should count, per condition? 1 = full price, 0 = nothing.
  *
  * "unknown" matters most: photos are often blurry. High = chase more maybes,

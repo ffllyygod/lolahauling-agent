@@ -117,7 +117,15 @@ export default function HomePage() {
         <section id="areas" className={s.areas}>
           <div>
             <h2>Where we work</h2>
-            <p>{site.cities.join(", ")} and nearby. Somewhere else? Send your zip code and we’ll tell you if we can help.</p>
+            <p>
+              {site.cities.map((city, i) => (
+                <span key={city}>
+                  {site.cityPages[city] ? <a href={page(site.cityPages[city])}>{city}</a> : city}
+                  {i < site.cities.length - 1 ? ", " : " "}
+                </span>
+              ))}
+              and nearby. Somewhere else? Send your zip code and we’ll tell you if we can help.
+            </p>
             <h2>When we’re open</h2>
             <dl>
               {site.hours.map((h) => (

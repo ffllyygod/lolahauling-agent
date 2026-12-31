@@ -52,6 +52,13 @@ export const site = {
     { text: "They took the stress off of wondering where I would go to dump everything. They move quick & are very professional.", name: "Antonio M." },
     { text: "Anthony responded quickly with a price, arrived on time, and even swept the area before leaving. Excellent service!", name: "Aric B." },
   ],
+  /** City pages that exist on the company's site. Other cities show as plain text. */
+  cityPages: {
+    Dallas: "/junk-removal-dallas-tx/",
+    Garland: "/junk-removal-garland/",
+    Mesquite: "/junk-removal-mesquite/",
+    Lancaster: "/junk-removal-lancaster-tx/",
+  } as Record<string, string>,
   cities: ["Dallas", "Fort Worth", "Garland", "Richardson", "Mesquite", "Addison", "Irving", "Plano", "Denton", "Lewisville", "Lancaster", "DeSoto", "Cedar Hill", "Waxahachie", "Midlothian"],
   faqs: [
     ["How much does it cost?", "It depends on how much there is, the type and weight of the items, access and labor. Send photos for a free quote. We review the details before work begins."],
